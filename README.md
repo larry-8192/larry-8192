@@ -16,7 +16,9 @@
     <i>[...] Thus, “free software” is a matter of liberty, not price. To understand the concept, you should think of “free” as in “free speech,” not as in “free beer.” [...]</i><br><br>
     — <i> GNU Project, "What is Free Software?" </i>
 </p>
+
 ---
+
 <p> 
     <a href="mailto:saless8192@gmail.com"><img src="https://img.shields.io/badge/-saless8192@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
