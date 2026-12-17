@@ -7,12 +7,9 @@
 </p>
 
 ---
-
 <p>
-    > I'm here to learn and, over time, contribute to open source. I'm not after a job, but rather to understand how systems work behind the scenes.
-</p>
-<p>
-    > My goal is to contribute to the GNU/Hurd and GNU/Mach microkernel when I gain more experience.
+    I'm here to learn and, over time, contribute to open source. I'm not after a job, but rather to understand how systems work behind the scenes.<br>
+    My goal is to contribute to the GNU/Hurd and GNU/Mach microkernel when I gain more experience.
 </p>
 <p align="center">
     <i>[...] Thus, “free software” is a matter of liberty, not price. To understand the concept, you should think of “free” as in “free speech,” not as in “free beer.” [...]</i><br><br>
