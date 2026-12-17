@@ -5,7 +5,9 @@
     <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
     <img src="https://img.shields.io/badge/GNU-A42E2B?style=for-the-badge&logo=gnu&logoColor=white" />
 </p>
+
 ---
+
 <p>
     I'm here to learn and, over time, contribute to open source. I'm not after a job, but rather to understand how systems work behind the scenes.
 </p>
